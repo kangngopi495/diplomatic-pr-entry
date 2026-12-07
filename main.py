@@ -6,7 +6,12 @@ on code it wrote itself the day before.
 
 import os
 
-ENTRY = "Yesterday I picked the nested loop because it was readable at 2am; happy to swap it for the map version if you think future-me deserves better."
+# The comment has two moves: own yesterday's choice, then defer to the
+# reviewer on the change — polite to yesterday-me, kind to future-me.
+OWNED_CHOICE = "Yesterday I picked the nested loop because it was readable at 2am"
+OFFERED_CHANGE = "happy to swap it for the map version if you think future-me deserves better."
+
+ENTRY = OWNED_CHOICE + "; " + OFFERED_CHANGE
 
 
 def main():
